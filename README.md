@@ -1,4 +1,4 @@
 # New Project
 
-This project is created from local System
-Created by Sridhar
+This project is created from local System.
+Created by Sridhar.
